@@ -15,20 +15,6 @@ class LoginPage extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Container(
-                width: 64,
-                height: 64,
-                decoration: BoxDecoration(
-                  color: Colors.red.shade50,
-                  borderRadius: BorderRadius.circular(18),
-                ),
-                child: const Icon(
-                  Icons.home_rounded,
-                  size: 34,
-                  color: Colors.red,
-                ),
-              ),
-              const SizedBox(height: 24),
               const Text(
                 "Welcome back",
                 style: TextStyle(
