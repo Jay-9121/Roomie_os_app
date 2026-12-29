@@ -1,104 +1,90 @@
 import 'package:flutter/material.dart';
+
 import 'dashboard.dart';
 
 class SignupPage extends StatelessWidget {
+  const SignupPage({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-
-      appBar: AppBar(
-        title: Text("Register"),
-      ),
-
-      body: Padding(
-        padding: EdgeInsets.all(20),
-
-        child: Column(
-          children: [
-
-            Text(
-              "Create Account",
-              style: TextStyle(
-                fontSize: 25,
-                fontWeight: FontWeight.bold,
+      appBar: AppBar(title: const Text("Create account")),
+      body: SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(24, 20, 24, 24),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Text(
+                "Join RoomieOS",
+                style: TextStyle(
+                  fontSize: 28,
+                  fontWeight: FontWeight.w800,
+                  color: Color(0xFF252525),
+                ),
               ),
-            ),
-
-            SizedBox(height: 20),
-
-            TextField(
-              decoration: InputDecoration(
-                labelText: "Full Name",
-                border: OutlineInputBorder(),
+              const SizedBox(height: 6),
+              Text(
+                "Create your profile to get started",
+                style: TextStyle(color: Colors.grey.shade600),
               ),
-            ),
-
-            SizedBox(height: 12),
-
-            TextField(
-              decoration: InputDecoration(
-                labelText: "Email",
-                border: OutlineInputBorder(),
+              const SizedBox(height: 24),
+              const TextField(
+                decoration: InputDecoration(
+                  labelText: "Full name",
+                  prefixIcon: Icon(Icons.person_outline_rounded),
+                ),
               ),
-            ),
-
-            SizedBox(height: 12),
-
-            TextField(
-              decoration: InputDecoration(
-                labelText: "Phone Number",
-                border: OutlineInputBorder(),
+              const SizedBox(height: 12),
+              const TextField(
+                keyboardType: TextInputType.emailAddress,
+                decoration: InputDecoration(
+                  labelText: "Email",
+                  prefixIcon: Icon(Icons.mail_outline_rounded),
+                ),
               ),
-            ),
-
-            SizedBox(height: 12),
-
-            TextField(
-              obscureText: true,
-              decoration: InputDecoration(
-                labelText: "Password",
-                border: OutlineInputBorder(),
+              const SizedBox(height: 12),
+              const TextField(
+                keyboardType: TextInputType.phone,
+                decoration: InputDecoration(
+                  labelText: "Phone number",
+                  prefixIcon: Icon(Icons.phone_outlined),
+                ),
               ),
-            ),
-
-            SizedBox(height: 12),
-
-            TextField(
-              obscureText: true,
-              decoration: InputDecoration(
-                labelText: "Confirm Password",
-                border: OutlineInputBorder(),
+              const SizedBox(height: 12),
+              const TextField(
+                obscureText: true,
+                decoration: InputDecoration(
+                  labelText: "Password",
+                  prefixIcon: Icon(Icons.lock_outline_rounded),
+                ),
               ),
-            ),
-
-            SizedBox(height: 20),
-
-            ElevatedButton(
-              style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.red,
-                foregroundColor: Colors.white,
+              const SizedBox(height: 12),
+              const TextField(
+                obscureText: true,
+                decoration: InputDecoration(
+                  labelText: "Confirm password",
+                  prefixIcon: Icon(Icons.lock_outline_rounded),
+                ),
               ),
-
-              onPressed: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (context) => Dashboard(),
-                  ),
-                );
-              },
-
-              child: Text("Register"),
-            ),
-
-            TextButton(
-              onPressed: () {
-                Navigator.pop(context);
-              },
-              child: Text("Already registered? Login"),
-            ),
-
-          ],
+              const SizedBox(height: 24),
+              ElevatedButton(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const Dashboard()),
+                  );
+                },
+                child: const Text("Create account"),
+              ),
+              TextButton(
+                onPressed: () {
+                  Navigator.pop(context);
+                },
+                child: const Text("Already have an account? Login"),
+              ),
+            ],
+          ),
         ),
       ),
     );
