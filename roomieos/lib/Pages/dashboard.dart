@@ -24,6 +24,8 @@ class _DashboardState extends State<Dashboard> {
 
   @override
   Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+
     return Scaffold(
       body: IndexedStack(index: _selectedIndex, children: _pages),
       bottomNavigationBar: NavigationBar(
@@ -33,26 +35,26 @@ class _DashboardState extends State<Dashboard> {
             _selectedIndex = index;
           });
         },
-        indicatorColor: Colors.red.shade50,
+        indicatorColor: colorScheme.primary.withValues(alpha: 0.08),
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.home_outlined),
-            selectedIcon: Icon(Icons.home_rounded, color: Colors.red),
+            selectedIcon: Icon(Icons.home_rounded),
             label: "Home",
           ),
           NavigationDestination(
             icon: Icon(Icons.meeting_room_outlined),
-            selectedIcon: Icon(Icons.meeting_room_rounded, color: Colors.red),
+            selectedIcon: Icon(Icons.meeting_room_rounded),
             label: "Rooms",
           ),
           NavigationDestination(
             icon: Icon(Icons.people_outline_rounded),
-            selectedIcon: Icon(Icons.people_rounded, color: Colors.red),
+            selectedIcon: Icon(Icons.people_rounded),
             label: "Roommates",
           ),
           NavigationDestination(
             icon: Icon(Icons.person_outline_rounded),
-            selectedIcon: Icon(Icons.person_rounded, color: Colors.red),
+            selectedIcon: Icon(Icons.person_rounded),
             label: "Profile",
           ),
         ],

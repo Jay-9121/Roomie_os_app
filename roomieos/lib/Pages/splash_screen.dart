@@ -23,6 +23,8 @@ class _SplashScreenState extends State<SplashScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+
     return Scaffold(
       body: Container(
         width: double.infinity,
@@ -42,13 +44,13 @@ class _SplashScreenState extends State<SplashScreen> {
                   width: 92,
                   height: 92,
                   decoration: BoxDecoration(
-                    color: Colors.red.shade50,
+                    color: colorScheme.primary.withValues(alpha: 0.08),
                     borderRadius: BorderRadius.circular(24),
                   ),
-                  child: const Icon(
+                  child: Icon(
                     Icons.home_rounded,
                     size: 48,
-                    color: Colors.red,
+                    color: colorScheme.primary,
                   ),
                 ),
                 const SizedBox(height: 20),
