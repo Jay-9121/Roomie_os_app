@@ -5,6 +5,7 @@ ThemeData getApplicationTheme() {
 
   return ThemeData(
     useMaterial3: true,
+    fontFamily: 'PlayfairDisplay',
     colorScheme: ColorScheme.fromSeed(
       seedColor: red,
       primary: red,
