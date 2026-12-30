@@ -31,7 +31,14 @@ class SignupPage extends StatelessWidget {
               const SizedBox(height: 24),
               const TextField(
                 decoration: InputDecoration(
-                  labelText: "Full name",
+                  labelText: "First name",
+                  prefixIcon: Icon(Icons.person_outline_rounded),
+                ),
+              ),
+              const SizedBox(height: 12),
+              const TextField(
+                decoration: InputDecoration(
+                  labelText: "Last name",
                   prefixIcon: Icon(Icons.person_outline_rounded),
                 ),
               ),
