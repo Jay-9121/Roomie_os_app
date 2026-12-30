@@ -62,7 +62,7 @@ class ProfilePage extends StatelessWidget {
           _ProfileInfoRow(
             icon: Icons.work_outline_rounded,
             label: "Occupation",
-            value: "Product designer",
+            value: "Student",
           ),
           _ProfileInfoRow(
             icon: Icons.location_on_outlined,
