@@ -69,11 +69,6 @@ class ProfilePage extends StatelessWidget {
             label: "Preferred area",
             value: "Kathmandu Valley",
           ),
-          _ProfileInfoRow(
-            icon: Icons.calendar_month_outlined,
-            label: "Move-in date",
-            value: "2083 Jestha 1",
-          ),
           const SizedBox(height: 18),
           const Text(
             "Preferences",
