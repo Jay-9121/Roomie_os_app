@@ -14,12 +14,12 @@ class HomePage extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             const Text(
-              "Good morning, Alex",
+              "Good morning, Jay",
               style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800),
             ),
             const SizedBox(height: 4),
             Text(
-              "Find a place that feels like home.",
+              "Find a place that feels like home in Nepal.",
               style: TextStyle(color: Colors.grey.shade600),
             ),
             const SizedBox(height: 22),
@@ -42,7 +42,7 @@ class HomePage extends StatelessWidget {
                           style: TextStyle(fontWeight: FontWeight.w700),
                         ),
                         SizedBox(height: 3),
-                        Text("Rooms and roommates near you"),
+                        Text("Rooms and roommates around Kathmandu"),
                       ],
                     ),
                   ),
@@ -111,12 +111,12 @@ class _FeaturedRoomCard extends StatelessWidget {
               SizedBox(width: 10),
               Expanded(
                 child: Text(
-                  "Sunny room in Brooklyn",
+                  "Sunny room in Baneshwor",
                   style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
                 ),
               ),
               Text(
-                "\$950/mo",
+                "रु 18,000/mo",
                 style: TextStyle(
                   color: Colors.red,
                   fontWeight: FontWeight.w700,
@@ -125,7 +125,7 @@ class _FeaturedRoomCard extends StatelessWidget {
             ],
           ),
           SizedBox(height: 12),
-          Text("Brooklyn, NY  ·  Private room  ·  Available now"),
+          Text("Kathmandu  ·  Private room  ·  Available now"),
         ],
       ),
     );

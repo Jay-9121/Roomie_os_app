@@ -27,7 +27,7 @@ class ProfilePage extends StatelessWidget {
                   radius: 30,
                   backgroundColor: Color(0xFFFFEBEE),
                   child: Text(
-                    "AR",
+                    "JP",
                     style: TextStyle(
                       color: Colors.red,
                       fontSize: 20,
@@ -40,14 +40,14 @@ class ProfilePage extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      "Alex Rivera",
+                      "Jay Pradhan",
                       style: TextStyle(
                         fontSize: 18,
                         fontWeight: FontWeight.w700,
                       ),
                     ),
                     SizedBox(height: 4),
-                    Text("alex.rivera@example.com"),
+                    Text("jay.pradhan@example.com"),
                   ],
                 ),
               ],
@@ -67,12 +67,12 @@ class ProfilePage extends StatelessWidget {
           _ProfileInfoRow(
             icon: Icons.location_on_outlined,
             label: "Preferred area",
-            value: "Brooklyn, NY",
+            value: "Kathmandu Valley",
           ),
           _ProfileInfoRow(
             icon: Icons.calendar_month_outlined,
             label: "Move-in date",
-            value: "June 1",
+            value: "2083 Jestha 1",
           ),
           const SizedBox(height: 18),
           const Text(
